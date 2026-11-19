@@ -12,6 +12,7 @@
 
 
 ## ~/recent builds  
+- **[swatchbook](https://folio-six-sepia.vercel.app/)** - extract real tokens from any website or screenshot into a structured DESIGN.md spec.
 - **[mockup](https://github.com/ArslanYM/mockup)** — generate high quality mockups for your saas instantly.
 - **[meld](https://github.com/ArslanYM/meld)** - talk to your favt ai chatbots at once.
 - **[kisanVoice](https://github.com/ArslanYM/kisanVoice)** - get live prices, NH44 logistics, and daily briefs by simply speaking in any local language
