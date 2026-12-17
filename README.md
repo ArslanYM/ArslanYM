@@ -1,6 +1,6 @@
 # Arsalan Yaqoob Malik
 
-Engineer from India working at Deloitte. Building AI full-stack SaaS applications and digital experiences at my venture, [asys studio](https://www.asysstudio.online/).
+Engineer from India working at Deloitte. Building AI full-stack SaaS applications and digital experiences.
 
 [asysstudio.online](https://www.asysstudio.online/) · [arsalanmalik.online](https://arsalanmalik.online)
 
