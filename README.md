@@ -13,4 +13,4 @@ Engineer from India working at Deloitte. Building AI full-stack SaaS application
 
 ---
 
-**X** [@ArsalanYmalik](https://x.com/ArsalanYmalik) · **Email** [your@email.com](mailto:your@email.com) · **Site** [arsalanmalik.online](https://arsalanmalik.online)
+**X** [@ArsalanYmalik](https://x.com/ArsalanYmalik) · **Email** [arsalanyaqmalik@gmail.com](mailto:arsalanyaqmalik@gmail.com]) · **Site** [arsalanmalik.online](https://arsalanmalik.online)
