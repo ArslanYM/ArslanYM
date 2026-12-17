@@ -8,12 +8,8 @@ Engineer from India working at Deloitte. Building AI full-stack SaaS application
 
 | Project | What it does |
 | :--- | :--- |
-| [swatchbook](https://swatch-book-md.vercel.app/) | Extract real tokens from any website or screenshot into a structured DESIGN.md spec |
-| [mockup](https://github.com/ArslanYM/mockup) | Generate high quality mockups for your SaaS instantly |
-| [meld](https://github.com/ArslanYM/meld) | Talk to your favorite AI chatbots at once |
-| [kisanVoice](https://github.com/ArslanYM/kisanVoice) | Get live prices, NH44 logistics, and daily briefs by speaking in any local language |
-| [mergeDoc](https://github.com/ArslanYM/mergedoc) | AI-powered release documentation that generates categorized changelog entries from merged PR diffs |
-| [vizTrack](https://viz-track.vercel.app/) | Smear reality in your browser |
+| [Monolith](https://monolith-site-delta.vercel.app/) | A terminal app for people with too many side projects |
+
 
 ---
 
