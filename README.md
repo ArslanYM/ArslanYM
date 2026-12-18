@@ -8,7 +8,8 @@ Engineer from India working at Deloitte. Building AI full-stack SaaS application
 
 | Project | What it does |
 | :--- | :--- |
-| [Monolith](https://monolith-site-delta.vercel.app/) | A terminal app for people with too many side projects |
+| [Monolith](https://monolith-site-delta.vercel.app/) | A terminal app for people with too many side projects. |
+| [Offgrid](https://arslanym.github.io/offgrid/) | Intelligence without connectivity. |
 
 
 ---
