@@ -10,6 +10,8 @@ Engineer from India working at Deloitte. Building AI full-stack SaaS application
 | :--- | :--- |
 | [Offgrid](https://arslanym.github.io/offgrid/) | Intelligence without connectivity. |
 | [Monolith](https://monolith-site-delta.vercel.app/) | A terminal app for people with too many side projects. |
+| [Vadi](https://arslanym.github.io/Vadi/) | Kashmir's Environment, Measured. |
+
 
 
 ---
