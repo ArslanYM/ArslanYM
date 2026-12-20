@@ -2,7 +2,7 @@
 
 Engineer from India working at Deloitte. Building AI full-stack SaaS applications and digital experiences.
 
-[asysstudio.online](https://www.asysstudio.online/) · [arsalanmalik.online](https://arsalanmalik.online)
+ [arsalanmalik.online](https://arsalanmalik.online) · [asysstudio.online](https://www.asysstudio.online/)
 
 ## Recent projects
 
