@@ -6,13 +6,15 @@ Engineer from India working at Deloitte. Building AI full-stack SaaS application
 
 ## Recent projects
 
+<!-- projects:start -->
 | Project | What it does |
 | :--- | :--- |
-| [Offgrid](https://arslanym.github.io/offgrid/) | Intelligence without connectivity. |
-| [Apharwat](https://apharwat.vercel.app/) | Ride the Gondola, Race the Mountain. |
-| [Dropbite](https://arslanym.github.io/Dropbite/) | A hungry little buddy for your mac. |
+| [Offgrid](https://arslanym.github.io/offgrid/) | Intelligence without connectivity. An open-source AI assistant that runs language models on your phone. |
 | [Monolith](https://monolith-site-delta.vercel.app/) | A terminal app for people with too many side projects. |
-| [Vadi](https://arslanym.github.io/Vadi/) | Kashmir's Environment, Measured. |
+| [Apharwat](https://apharwat.vercel.app) | Ride the gondola. Race the Mountain. |
+| [Dropbite](https://arslanym.github.io/Dropbite/) | A little buddy on your Mac screen that eats the files, links and screenshots you drag to it. Free, local, open source. |
+| [Mergedoc](https://mergedoc-website.vercel.app/) | the zero-config, AI-powered changelog generator for modern developers |
+<!-- projects:end -->
 
 
 
